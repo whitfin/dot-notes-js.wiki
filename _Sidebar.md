@@ -4,3 +4,4 @@
   - [Parsing Notation](https://github.com/zackehh/dot-notes/wiki/Parsing-Notation)
   - [Recursive Iteration](https://github.com/zackehh/dot-notes/wiki/Recursive-Iteration)
   - [Error Handling](https://github.com/zackehh/dot-notes/wiki/Exceptions-and-Parsing-Errors)
+- [Migration From 1.x To 2.x](https://github.com/zackehh/dot-notes/wiki/Migration-From-1.x-To-2.x)
