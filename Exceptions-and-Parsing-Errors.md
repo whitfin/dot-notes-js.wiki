@@ -1,3 +1,5 @@
 Due to the fact that not all Strings can be parsed as valid dot/bracket notation, it's necessary to throw our own Errors in such scenarios. Because of this, a `ParseException` can be thrown by several of the functions in this library (this is noted alongside the API definition of the function).
 
 If a String cannot be parsed, this Error will be thrown with a message containing an attempt at explaining exactly where the parsing failed. This is an **estimate**, due to the nature of how Dot Notes does it's parsing, however it should be pretty accurate in most cases and allow you to figure out exactly what you're doing incorrectly.
+
+This Exception class is exported along with Dot Notes, in order to allow you to catch it easily. This means you can access it via `require('dot-notes').ParseException`.
