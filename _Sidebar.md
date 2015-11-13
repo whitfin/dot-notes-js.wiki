@@ -1,3 +1,4 @@
+- [Getting Started](https://github.com/zackehh/dot-notes/wiki/Getting-Started)
 - API
   - [Creating Keys](https://github.com/zackehh/dot-notes/wiki/Creating-Keys)
   - [Retrieving Keys](https://github.com/zackehh/dot-notes/wiki/Retrieving-Keys)
