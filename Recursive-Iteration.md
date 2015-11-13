@@ -1,4 +1,4 @@
-*Disclaimer: The previous versions of Dot Notes came with two additional functions; `flatten` and `inflate`. Under the hood, these functions were implemented using the `recurse` function available in 2.x. Due to this, and the less frequent use case of flattening in such a way, `recurse` is now replacing these two functions as the publicly exported option. If you need to recreate `flatten` and `inflate` in your own code, there's a wiki page to show you how TODO.*
+*Disclaimer: The previous versions of Dot Notes came with two additional functions; `flatten` and `inflate`. Under the hood, these functions were implemented using the `recurse` function available in 2.x. Due to this, and the less frequent use case of flattening in such a way, `recurse` is now replacing these two functions as the publicly exported option. If you need to recreate `flatten` and `inflate` in your own code, there's a [wiki page](https://github.com/zackehh/dot-notes/wiki/Migration-From-1.x-To-2.x) to show you how.*
 
 ### API
 
