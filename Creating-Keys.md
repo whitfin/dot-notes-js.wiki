@@ -1,4 +1,10 @@
-### create(path[, value][, object])
+### API
+
+|  Name  |        Signature        |
+|--------|-------------------------|
+| create | path[, value][, object] |
+
+### Description
 
 Dot Notes allows you the ability to create a potentially nested key inside an Object with very little effort using the `create` function. This function accepts a path of dot/bracket notation, an optional value, and an optional target object. If no value is provided, naturally `undefined` will be used. If no target is provided, a logical container will be selected and populated, before being returned.
 
