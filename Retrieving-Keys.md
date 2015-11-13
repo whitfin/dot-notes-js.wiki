@@ -1,8 +1,8 @@
 ### API
 
-|  Name  |    Signature   |
-|--------|----------------|
-|   get  | (path, object) |
+|  Name  |    Signature   |       Throws     |
+|--------|----------------|------------------|
+|   get  | (path, object) |[ParseException](https://github.com/zackehh/dot-notes/wiki/Exceptions-and-Parsing-Errors)|
 
 ### Description
 
