@@ -1,8 +1,8 @@
 ### API
 
-|  Name  |        Signature        |
-|--------|-------------------------|
-| create | path[, value][, object] |
+|  Name  |         Signature         |
+|--------|---------------------------|
+| create | (path[, value][, object]) |
 
 ### Description
 
