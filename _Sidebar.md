@@ -1,3 +1,6 @@
 - API
   - [Creating Keys](https://github.com/zackehh/dot-notes/wiki/Creating-Keys)
   - [Retrieving Keys](https://github.com/zackehh/dot-notes/wiki/Retrieving-Keys)
+  - [Parsing Notation](https://github.com/zackehh/dot-notes/wiki/Parsing-Notation)
+  - [Error Handling](https://github.com/zackehh/dot-notes/wiki/Exceptions-and-Parsing-Errors)
+  - [Recursive Iteration](https://github.com/zackehh/dot-notes/wiki/Recursive-Iteration)
