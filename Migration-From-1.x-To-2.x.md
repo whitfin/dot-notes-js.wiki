@@ -10,10 +10,10 @@ These examples are lifted from the 1.x version of Dot Notes. Implement your own 
 var dots = require('dot-notes');
 
 function flatten(obj){
-  var result = { };
+  var notatedObj = { };
 
   dots.recurse(obj, function(value, key, path){
-    result[path] = value;
+    notatedObj[path] = value;
   });
 
   return notatedObj;
