@@ -26,12 +26,12 @@ function flatten(obj){
 var dots = require('dot-notes');
 
 function inflate(flattened, target){
-  var flattened = target || { };
+  var output = target || { };
 
   Object.keys(flattened).forEach(function(k){
-    dots.create(k, flattened[k], unNotatedObj);
+    dots.create(k, flattened[k], output);
   });
 
-  return flattened;
+  return output;
 }
 ```
