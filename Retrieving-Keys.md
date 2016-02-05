@@ -2,7 +2,7 @@
 
 |  Name  |    Signature   |       Throws     |
 |--------|----------------|------------------|
-|   get  | (path, object) |[ParseException](https://github.com/zackehh/dot-notes/wiki/Exceptions-and-Parsing-Errors)|
+|   get  | (object, path) |[ParseException](https://github.com/zackehh/dot-notes/wiki/Exceptions-and-Parsing-Errors)|
 
 ### Description
 
@@ -16,7 +16,7 @@ var dots = require('dot-notes');
 
 /* Objects */
 
-var val = dots.get('this.is.my.path', {
+var val = dots.get({
   "this": {
     "is": {
       "my": {
@@ -24,12 +24,12 @@ var val = dots.get('this.is.my.path', {
       }
     }
   }
-});
+}, 'this.is.my.path');
 
 // val == 5
 
 /* Arrays */
-var val2 = dots.get('[0].value', [ { "value": 5 } ]);
+var val2 = dots.get([ { "value": 5 } ], '[0].value');
 
 // val2 == 5
 ```
